@@ -10,3 +10,5 @@ ul { list-style: none; padding: 0; }
 li { justify-content: space-between; align-items: center; padding: 0.5rem 0; border-bottom: 1px solid #e6eaee; }
 label { overflow-wrap: anywhere; }
 .done { text-decoration: line-through; color: #5d6b78; }
+button { cursor: pointer; border: 1px solid #b8c2cc; border-radius: 4px; }
+button:hover { border-color: #1f5f8b; }
