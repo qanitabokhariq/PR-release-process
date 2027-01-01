@@ -5,4 +5,4 @@
 ## Checklist
 - [ ] `npm test` passes
 - [ ] Tests added or updated where needed
-- [ ] AI review comments addressed
+- [ ] All review comments resolved

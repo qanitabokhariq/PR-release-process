@@ -1,6 +1,6 @@
 import { test } from 'node:test';
 import assert from 'node:assert/strict';
-import { addTask, toggleTask, removeTask, filterTasks, countRemaining } from '../src/tasks.js';
+import { addTask, toggleTask, removeTask, filterTasks, countRemaining } from '../tasks.js';
 
 const sample = [
   { id: '1', title: 'Design', done: false },

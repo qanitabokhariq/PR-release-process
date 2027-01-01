@@ -1,6 +1,6 @@
 # Team Task Board
 
-A small front-end app for practising our pull request workflow.
+A small app for practising our pull request workflow. The UI is in `frontend/`, and the API is in `backend/`.
 
 - Run it: `npm start`, then open http://localhost:3000
 - Test it: `npm test`
