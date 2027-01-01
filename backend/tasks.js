@@ -1,8 +1,13 @@
 // Pure task logic: no DOM access, so it is easy to test.
 
+export const MAX_TITLE_LENGTH = 100;
+
 export function addTask(tasks, title, id = crypto.randomUUID()) {
   const trimmed = title.trim();
   if (!trimmed) throw new Error('Task title is required');
+  if (trimmed.length > MAX_TITLE_LENGTH) {
+    throw new Error(`Task title must be ${MAX_TITLE_LENGTH} characters or fewer`);
+  }
   return [...tasks, { id, title: trimmed, done: false }];
 }
 

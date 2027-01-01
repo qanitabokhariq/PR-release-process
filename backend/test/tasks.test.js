@@ -15,6 +15,11 @@ test('addTask rejects an empty title', () => {
   assert.throws(() => addTask([], '   '), /title is required/);
 });
 
+test('addTask allows 100 characters and rejects 101', () => {
+  assert.equal(addTask([], 'a'.repeat(100)).length, 1);
+  assert.throws(() => addTask([], 'a'.repeat(101)), /100 characters or fewer/);
+});
+
 test('addTask does not change the original list', () => {
   const original = [];
   addTask(original, 'Test');
