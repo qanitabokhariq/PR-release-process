@@ -1,0 +1,17 @@
+# CodeRabbit does not start by itself on small public repos, so ask it to.
+name: AI review
+on:
+  pull_request:
+    branches: [main]
+    types: [opened, reopened, ready_for_review]
+permissions:
+  pull-requests: write
+jobs:
+  request-ai-review:
+    if: ${{ !github.event.pull_request.draft }}
+    runs-on: ubuntu-latest
+    steps:
+      - run: gh pr comment "$PR_URL" --body "@coderabbitai review"
+        env:
+          GH_TOKEN: ${{ github.token }}
+          PR_URL: ${{ github.event.pull_request.html_url }}
