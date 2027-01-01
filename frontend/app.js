@@ -5,6 +5,7 @@ const form = document.querySelector('#task-form');
 const input = document.querySelector('#task-input');
 const list = document.querySelector('#task-list');
 const count = document.querySelector('#count');
+const emptyText = document.querySelector('#empty');
 const errorText = document.querySelector('#error');
 const filters = document.querySelectorAll('[data-filter]');
 
@@ -59,6 +60,7 @@ function render() {
       return item;
     }),
   );
+  emptyText.hidden = list.children.length > 0;
   count.textContent = `${tasks.filter(matches.active).length} remaining`;
   filters.forEach((b) => b.setAttribute('aria-pressed', String(b.dataset.filter === filter)));
 }
